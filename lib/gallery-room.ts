@@ -6,7 +6,7 @@ const ART_HEIGHT = 1.8;
 const artX = (index: number) => index * SPACING;
 // Physical dimensions, enlarged equally by 3 for the exhibition.
 const paintingSize = (artwork: (typeof artworks)[number]) => {
-  const match = artwork.dimensions.match(/([\d.,]+)\s*[×x]\s*([\d.,]+)\s*cm/i);
+  const match = artwork.dimensions.match(/^([\d.,]+)\s*[×x]\s*([\d.,]+)(?:\s*[×x]\s*[\d.,]+)?\s*cm/i);
   if (!match) throw new Error(`Missing dimensions: ${artwork.title}`);
   const sides = match.slice(1, 3).map(value => Number(value.replace(",", ".")) * 0.03);
   const short = Math.min(...sides), long = Math.max(...sides);

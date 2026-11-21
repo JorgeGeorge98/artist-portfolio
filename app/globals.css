@@ -136,6 +136,9 @@ a, button { touch-action: manipulation; }
 .painted-text-base { display: block; }
 .painted-text-pigment { position: absolute; inset: 0; pointer-events: none; opacity: 0; background-image: url('/textures/paint-grain.svg'), linear-gradient(110deg, var(--pigment-stops)); background-size: 160px 160px, 190% 100%; background-blend-mode: multiply; background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
 .painted-text-pigment * { color: transparent !important; -webkit-text-fill-color: transparent; }
+/* Let the pigment cover descenders and italic overhangs beyond the text box.
+   Matching padding keeps the decorative copy aligned with the original. */
+.painted-text-pigment { inset: -.1em -.16em -.22em; padding: .1em .16em .22em; }
 .painted-text-light .painted-text-pigment { background-image: url('/textures/paint-grain.svg'), linear-gradient(110deg, #ffe06a 0%, #ffad94 22%, #f7b7e2 43%, #c0b5ff 62%, #6ee0dc 80%, #ffe06a 100%); background-blend-mode: soft-light; }
 @media (forced-colors: active) { body { background-image: none; } .painted-text-pigment, .paint-background { display: none; } }
 .nav-link { --nav-pigment: var(--primary-dark); position: relative; display: inline-flex; align-items: center; min-height: 44px; padding-block: 12px; transition: color .3s ease, transform .4s cubic-bezier(.2,.7,.2,1); }

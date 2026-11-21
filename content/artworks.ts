@@ -19,7 +19,7 @@ export const artworks: Artwork[] = [
   {
     "title": "Serenidad",
     "description": "Reflejo de la estabilidad alcanzada tras una etapa de cambios y transición. El busto de perfil revela el paso del movimiento hacia un encuentro con el equilibrio y la calma.",
-    "dimensions": "55 × 38 cm",
+    "dimensions": "35 × 55 × 4 cm",
     "year": 2026,
     "price": 250,
     "src": "/artworks/serenidad.jpg",
@@ -31,7 +31,7 @@ export const artworks: Artwork[] = [
   {
     "title": "Florecer y Renacer",
     "description": "Florecer: Una invitación a nuevas experiencias y a la creación de un espacio lleno de sueños y ambiciones. Esta obra propone un punto de encuentro, inspiración y motivación donde la naturaleza y la figura humana se entrelazan.\n\nRenacer: Esta obra refleja el despertar de mi mundo interior y la fuerza para resurgir y reconstruir mis ambiciones y sueños. Nace desde la intención de dar vida a nuevas oportunidades, dejando atrás las inseguridades, los miedos y los bloqueos.",
-    "dimensions": "60 × 30 cm cada obra",
+    "dimensions": "30 × 60 cm cada obra",
     "year": 2026,
     "price": 200,
     "priceNote": "por obra",
@@ -56,7 +56,7 @@ export const artworks: Artwork[] = [
   {
     "title": "Presencia",
     "description": "Reflejo de un estado de cambio y movimiento donde cada vivencia forma parte de mi propia transformación. El gesto de la figura transmite la superación personal, recordando que el tiempo y la constancia son fundamentales en los días con menos fuerza y energía.",
-    "dimensions": "50 × 40 cm",
+    "dimensions": "40 × 50 × 3,5 cm",
     "year": 2026,
     "price": 210,
     "src": "/artworks/presencia.jpg",
@@ -92,7 +92,7 @@ export const artworks: Artwork[] = [
   {
     "title": "Equilibrio",
     "description": "La búsqueda de un punto medio entre el ritmo de la vida cotidiana y la necesidad de encontrar calma. A través del yoga y la meditación, trabajamos la conexión entre cuerpo y mente, buscando un balance que nos permita mantenernos centrados y alcanzar una mayor estabilidad interior.",
-    "dimensions": "40 × 30 cm",
+    "dimensions": "30 × 40 cm",
     "year": 2025,
     "price": 150,
     "src": "/artworks/equilibrio.jpg",
@@ -262,7 +262,7 @@ export const artworks: Artwork[] = [
   {
     "title": "Entre pétalos",
     "description": "Estar rodeados de naturaleza nos permite desconectar del ritmo cotidiano y conectar con nuestras sensaciones. Los colores, las formas y los aromas de las flores despiertan nuestra sensibilidad y nos trasladan a un espacio diferente, donde podemos dejar de lado las preocupaciones y disfrutar de lo que nos rodea.",
-    "dimensions": "35 × 27 cm",
+    "dimensions": "27,5 × 35 cm",
     "year": 2026,
     "price": 120,
     "src": "/artworks/entre petalos.jpg",

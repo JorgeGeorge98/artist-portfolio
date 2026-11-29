@@ -1,11 +1,12 @@
 ﻿# Daniela Salem portfolio
 
 Bilingual contemporary art portfolio built with Next.js App Router, TypeScript,
-Tailwind CSS, Motion and Three.js. Prepared as a static Cloudflare Pages site.
+Tailwind CSS, Motion and Three.js. The site is exported as static files for Netlify
+or Cloudflare Pages.
 
 ## Development and verification
 
-Use Node.js 22 (also specified in `.node-version`).
+Use Node.js 22 (specified in `.node-version` and `package.json`).
 
 ```sh
 npm ci
@@ -21,6 +22,24 @@ The export finalizer also supplies flattened navigation-file aliases when buildi
 on Windows, to avoid a Next.js 16.4 static-export prefetch filename mismatch.
 `npm run preview` serves the exported files at http://127.0.0.1:3000, without a
 Next.js server. Stop development before previewing on the same port.
+
+## Netlify deployment
+
+Import the Git repository in Netlify. Leave the base directory blank if
+`artist-portfolio` is the repository root. If the repository includes its
+parent folder, set the base directory to `artist-portfolio`.
+
+`netlify.toml` runs `npm run build` on Node.js 22 and publishes `out/` as a
+static site. It skips Netlify's Next.js runtime and disables Pretty URLs to
+preserve the existing canonical paths. The export already includes the
+`_redirects` and `_headers` files that Netlify reads.
+
+Verify both languages and the 3D gallery on the `.netlify.app` URL before
+adding `danielasalem.art` under **Domain management → Production domains**.
+Set it as the primary domain and use the DNS records Netlify shows under
+**Pending DNS verification**. If keeping Cloudflare DNS, set the relevant
+web records to **DNS only** and keep unrelated records in place. Check HTTPS,
+the language routes and `/sitemap.xml` after switching.
 
 ## Cloudflare Pages deployment
 
@@ -57,7 +76,7 @@ English: `/en`, `/en/about`, `/en/gallery`.
 `app/[lang]` are shared by both languages, and only English is exported through
 the dynamic language segment. All six routes are HTML files; no Proxy or
 server rewrite is needed. `public/_redirects` redirects the former `/es` URLs.
-A bilingual `404.html` handles unknown URLs with a real 404 on Pages.
+A bilingual `404.html` handles unknown URLs on Netlify and Cloudflare Pages.
 `public/_headers` sets static-asset caching and basic response headers.
 
 Update both versions when editing text. English UI translations are in
@@ -95,7 +114,6 @@ service or endpoint.
 ## Before publishing
 
 Check both languages, mobile navigation, search, artwork details, sold labels,
-inquiry links and the 3D gallery on the Pages preview URL. Confirm final artwork
-information with the artist. Add the real domain/social sharing image to metadata
-when those are available. Keep originals under Cloudflare Pages' 25 MiB per-file
-limit; the build checks this and the free-plan 20,000-file limit.
+inquiry links and the 3D gallery on the preview URL. Confirm final artwork
+information with the artist. The build checks the 25 MiB per-file and
+20,000-file limits to keep the export compatible with Cloudflare Pages as well.

@@ -549,3 +549,7 @@ a, button { touch-action: manipulation; }
 .language-switch a { display: grid; place-items: center; min-width: 2rem; min-height: 2.75rem; opacity: .6; transition: opacity .2s; }
 .language-switch a[aria-current], .language-switch a:hover { opacity: 1; text-decoration: underline; text-underline-offset: .4rem; }
 @media (max-width: 639px) { .site-header { flex-wrap: wrap; justify-content: center; gap: .2rem; padding-top: 1rem; padding-bottom: .5rem; } .site-header nav { width: 100%; justify-content: center; gap: clamp(.7rem, 3vw, 1.5rem); } }
+
+#nl-badge-frame {
+  display: none !important;
+}
